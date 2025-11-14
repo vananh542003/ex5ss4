@@ -1,0 +1,25 @@
+.title {
+    color: blue;
+    font-weight: bold;
+    font-size: 24px;
+  }
+  
+  .desc {
+    color: red;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  .tip-box {
+    background-color: #fff8c6;
+    border-left: 8px solid orange;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  
+  .tip-box .highlight {
+    font-weight: bold;
+  }
+  
